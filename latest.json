@@ -1,0 +1,8 @@
+{
+    "version": "1.2.2",
+    "url": "https://polytricity.itch.io/intengine",
+    "notes": [
+        "Fixed the player shaking against walls on the right.",
+        "Fixed the player missing on title cards."
+    ]
+}

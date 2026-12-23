@@ -1,8 +1,12 @@
 {
-    "version": "1.2.2",
+    "version": "1.3.0",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "Fixed the player shaking against walls on the right.",
-        "Fixed the player missing on title cards."
+        "Find (Ctrl+F, or the Find button): type a page, a setting, a rule or the name of a room, actor, song or variable, and go straight to it.",
+        "Boss music: the level's song comes back when the boss is gone, and a boss made by a rule now plays its own music.",
+        "Score and lives have an outline, so they can be read on light backgrounds.",
+        "Screen flash is off unless you allow it for a game (Play, The game), and it follows Reduce screen flash in Options.",
+        "The buttons at the top fit in smaller windows.",
+        "Intengine tells you when a new version is out. You can turn this off in Options."
     ]
 }

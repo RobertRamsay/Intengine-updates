@@ -1,8 +1,10 @@
 {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "Importing a PNG into a sprite keeps your other frames. It goes into the selected frame if that is empty; if not, you choose where it goes.",
-        "New tile and Duplicate stop at the machine's tile limit, and the tile set says how many tiles it can grow to."
+        "Stop, set speed of, turn, speed up and move to tile now work on actors that move by themselves, such as patrolling enemies and projectiles.",
+        "New action: start moving again. It sets off an actor that a rule stopped or gave its own speed.",
+        "When a rule makes the player jump (a spring, or landing on an enemy), they go the full height without holding A. Check the jump power in your rules: it may be higher than you are used to.",
+        "This hits a wall no longer counts the floor, a speed or a chance of 0 really is 0, rules can change this one's health, and the idle animation you choose is the one that plays."
     ]
 }

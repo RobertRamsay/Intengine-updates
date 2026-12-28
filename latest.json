@@ -1,9 +1,8 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "Enemies that wander, chase or fly to the player now play walk_up, walk_down, walk_left and walk_right (and idle_up and so on) for the way they go, if their sprite has them.",
-        "New template: Run and gun. A player who shoots in 8 directions with an aim lock, and enemies that face the way they go. On every machine.",
-        "A wandering enemy now stands when it pauses, and shooting the way it faces includes up and down. If your game has wandering enemies, play it and check them."
+        "Gamepads: the D-pad should now work on controllers that only had a working stick, mostly on Linux.",
+        "Games you export get this too. Export a game again to update it."
     ]
 }

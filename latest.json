@@ -1,10 +1,9 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "New movement: Player: top-down (8 directions). The player walks, faces and shoots diagonally too, and plays walk_upright, idle_downleft and so on for the way it faces. Missing ones use the nearest there is.",
-        "Aim lock, on the Actors page: choose a button for a top-down player to hold, and it keeps facing one way while it walks any way. Works in 4 and 8 directions.",
-        "Stops facing: choose whether an 8-direction player keeps the last of its 8 angles when it stops, or stands facing left, right, up or down.",
-        "Play animation plays the one for the way a top-down player faces: shoot plays shoot_up, shoot_left and so on, if the sprite has them."
+        "Enemies that wander, chase or fly to the player now play walk_up, walk_down, walk_left and walk_right (and idle_up and so on) for the way they go, if their sprite has them.",
+        "New template: Run and gun. A player who shoots in 8 directions with an aim lock, and enemies that face the way they go. On every machine.",
+        "A wandering enemy now stands when it pauses, and shooting the way it faces includes up and down. If your game has wandering enemies, play it and check them."
     ]
 }

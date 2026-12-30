@@ -1,8 +1,10 @@
 {
-    "version": "1.4.2",
+    "version": "1.5.0",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "Gamepads: the D-pad should now work on controllers that only had a working stick, mostly on Linux.",
-        "Games you export get this too. Export a game again to update it."
+        "Rules can go to the next room, so one rule can serve every level in your game.",
+        "Drag with the middle mouse button to move the map, tile and sprite pictures.",
+        "Folders for actors and sprites.",
+        "The tabs at the top stay in the same place on every page."
     ]
 }

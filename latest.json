@@ -1,10 +1,10 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "url": "https://polytricity.itch.io/intengine",
     "notes": [
-        "Rules can go to the next room, so one rule can serve every level in your game.",
-        "Drag with the middle mouse button to move the map, tile and sprite pictures.",
-        "Folders for actors and sprites.",
-        "The tabs at the top stay in the same place on every page."
+        "A new side-on fox with a proper run and a flowing tail.",
+        "Fall, land and skid animations for platform players.",
+        "Enemies, planes and shots can face 8 ways.",
+        "Planes in Ironclad Skies and darts in Star Lance no longer fly backwards."
     ]
 }
